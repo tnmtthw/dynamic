@@ -31,16 +31,14 @@ export function Navbar() {
         scrolled ? "bg-black/85 backdrop-blur-md" : "bg-gradient-to-b from-black/60 to-transparent"
       }`}
     >
-      <nav className="mx-auto flex max-w-7xl items-center justify-between px-6 py-5 lg:px-10">
-        <a href="#home" className="flex flex-col leading-none">
-          <span className="text-xl font-extrabold tracking-[0.25em] text-white">
-            {site.brand}
-          </span>
-          <span className="mt-1 text-[8px] font-medium tracking-[0.35em] text-white/60">
-            PHOTO &amp; VIDEO SERVICES
-          </span>
+      <nav className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4 lg:px-10">
+        <a href="#home" className="shrink-0">
+          <img
+            src="/asset/logo/dynamic.png"
+            alt={`${site.brand} Photo & Video`}
+            className="h-12 w-12 object-contain sm:h-14 sm:w-14"
+          />
         </a>
-
         <ul className="hidden items-center gap-8 lg:flex">
           {site.nav.map((item) => (
             <li key={item.href}>
@@ -86,9 +84,11 @@ export function Navbar() {
         }`}
       >
         <div className="flex items-center justify-between px-6 py-5">
-          <span className="text-xl font-extrabold tracking-[0.25em] text-white">
-            {site.brand}
-          </span>
+          <img
+            src="/asset/logo/dynamic.png"
+            alt={`${site.brand} Photo & Video`}
+            className="h-12 w-12 object-contain"
+          />
           <button
             type="button"
             aria-label="Close menu"
