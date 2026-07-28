@@ -6,3 +6,6 @@ export { services } from "./services";
 export { stats } from "./stats";
 export { testimonials } from "./testimonials";
 export { galleryImages } from "./gallery";
+export { aboutPage } from "./about";
+export { packagesPage } from "./packages";
+export { servicesPage } from "./services-page";

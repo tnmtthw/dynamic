@@ -4,19 +4,25 @@ import useSWR, { type SWRConfiguration } from "swr";
 import { fetcher, postJson } from "./fetcher";
 import { ENDPOINTS } from "./endpoints";
 import {
+  aboutPage as aboutData,
   features as featuresData,
   featuredStories as storiesData,
   heroSlides as heroData,
+  packagesPage as packagesData,
   services as servicesData,
+  servicesPage as servicesPageData,
   siteConfig as siteData,
   stats as statsData,
   testimonials as testimonialsData,
 } from "@/data";
 import type {
+  AboutPage,
   Feature,
   FeaturedStory,
   HeroSlide,
+  PackagesPage,
   Service,
+  ServicesPage,
   SiteConfig,
   Stat,
   Testimonial,
@@ -81,6 +87,27 @@ export function useTestimonials() {
   return useSWR<Testimonial[]>(ENDPOINTS.testimonials, fetcher, {
     ...defaultConfig,
     fallbackData: testimonialsData,
+  });
+}
+
+export function useAbout() {
+  return useSWR<AboutPage>(ENDPOINTS.about, fetcher, {
+    ...defaultConfig,
+    fallbackData: aboutData,
+  });
+}
+
+export function usePackages() {
+  return useSWR<PackagesPage>(ENDPOINTS.packages, fetcher, {
+    ...defaultConfig,
+    fallbackData: packagesData,
+  });
+}
+
+export function useServicesPage() {
+  return useSWR<ServicesPage>(ENDPOINTS.servicesPage, fetcher, {
+    ...defaultConfig,
+    fallbackData: servicesPageData,
   });
 }
 
