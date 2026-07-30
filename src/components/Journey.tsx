@@ -91,7 +91,7 @@ export function Journey() {
                   aria-label={`Testimonial ${i + 1}`}
                   onClick={() => setActive(i)}
                   className={`h-2 w-2 rounded-full transition-colors ${
-                    i === active ? "bg-white" : "bg-white/30"
+                    i === active ? "bg-brand" : "bg-white/30"
                   }`}
                 />
               ))}

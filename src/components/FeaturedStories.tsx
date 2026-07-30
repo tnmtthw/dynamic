@@ -37,7 +37,7 @@ export function FeaturedStories() {
               </p>
               <h3 className="mt-1 text-xl font-bold text-white">{story.title}</h3>
               <p className="text-xs text-white/60">{story.location}</p>
-              <span className="mt-3 inline-flex items-center gap-1 text-[11px] font-semibold uppercase tracking-[0.15em] text-white">
+              <span className="mt-3 inline-flex items-center gap-1 text-[11px] font-semibold uppercase tracking-[0.15em] text-brand">
                 View Story
                 <ArrowUpRightIcon className="h-3.5 w-3.5" />
               </span>

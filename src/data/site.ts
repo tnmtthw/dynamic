@@ -5,20 +5,21 @@ export const siteConfig: SiteConfig = {
   tagline: "Every moment. Beautifully preserved.",
   nav: [
     { label: "Home", href: "/" },
-    { label: "Portfolio", href: "/#portfolio" },
+    { label: "Portfolio", href: "/portfolio" },
     { label: "Services", href: "/services" },
     { label: "Packages", href: "/packages" },
     { label: "About", href: "/about" },
-    { label: "Testimonials", href: "/#testimonials" },
-    { label: "Contact", href: "/#contact" },
+    // Hidden for now — restore when ready:
+    // { label: "Testimonials", href: "/#testimonials" },
+    // { label: "Contact", href: "/#contact" },
   ],
   quickLinks: [
     { label: "Home", href: "/" },
-    { label: "Portfolio", href: "/#portfolio" },
+    { label: "Portfolio", href: "/portfolio" },
     { label: "Services", href: "/services" },
     { label: "Packages", href: "/packages" },
     { label: "About", href: "/about" },
-    { label: "Contact", href: "/#contact" },
+    // { label: "Contact", href: "/#contact" },
   ],
   socials: [
     { id: "fb", platform: "facebook", href: "https://facebook.com" },

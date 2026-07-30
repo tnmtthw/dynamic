@@ -32,6 +32,7 @@ export function Navbar() {
     if (href === "/about") return pathname === "/about";
     if (href === "/packages") return pathname === "/packages";
     if (href === "/services") return pathname === "/services";
+    if (href === "/portfolio") return pathname.startsWith("/portfolio");
     if (href === "/") return pathname === "/";
     return false;
   };
@@ -49,7 +50,7 @@ export function Navbar() {
           <img
             src="/asset/logo/dynamic.png"
             alt={`${site.brand} Photo & Video`}
-            className="h-12 w-12 object-contain sm:h-14 sm:w-14"
+            className="h-12 w-full object-contain sm:h-14 sm:w-full"
           />
         </Link>
 
@@ -62,7 +63,7 @@ export function Navbar() {
                   href={item.href}
                   className={`text-[11px] font-semibold uppercase tracking-[0.15em] transition-colors ${
                     active
-                      ? "text-white underline underline-offset-8"
+                      ? "text-white underline decoration-brand underline-offset-8"
                       : "text-white/80 hover:text-white"
                   }`}
                 >
@@ -76,7 +77,7 @@ export function Navbar() {
         <div className="flex items-center gap-3">
           <Link
             href="/#contact"
-            className="hidden rounded-full border border-white/70 px-6 py-2.5 text-[11px] font-semibold uppercase tracking-[0.15em] text-white transition-colors hover:bg-white hover:text-black sm:inline-block"
+            className="hidden rounded-full border border-brand px-6 py-2.5 text-[11px] font-semibold uppercase tracking-[0.15em] text-white transition-colors hover:bg-brand hover:text-white sm:inline-block"
           >
             Book Now
           </Link>
@@ -85,13 +86,6 @@ export function Navbar() {
             aria-label="Toggle menu"
             onClick={() => setOpen((v) => !v)}
             className="flex h-10 w-10 items-center justify-center rounded-full text-white lg:hidden"
-          >
-            <MenuIcon className="h-6 w-6" />
-          </button>
-          <button
-            type="button"
-            aria-label="Menu"
-            className="hidden h-10 w-10 items-center justify-center text-white lg:flex"
           >
             <MenuIcon className="h-6 w-6" />
           </button>
@@ -127,7 +121,7 @@ export function Navbar() {
                 href={item.href}
                 onClick={() => setOpen(false)}
                 className={`block border-b border-white/10 py-4 text-lg font-medium ${
-                  isActive(item.href) ? "text-white" : "text-white/90"
+                  isActive(item.href) ? "text-brand" : "text-white/90"
                 }`}
               >
                 {item.label}
@@ -138,7 +132,7 @@ export function Navbar() {
             <Link
               href="/#contact"
               onClick={() => setOpen(false)}
-              className="block rounded-full bg-white px-6 py-3 text-center text-sm font-semibold uppercase tracking-[0.15em] text-black"
+              className="block rounded-full bg-brand px-6 py-3 text-center text-sm font-semibold uppercase tracking-[0.15em] text-white hover:bg-brand-hover"
             >
               Book Now
             </Link>

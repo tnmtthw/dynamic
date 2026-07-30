@@ -9,5 +9,10 @@ export const ENDPOINTS = {
   testimonials: "/api/testimonials",
   about: "/api/about",
   packages: "/api/packages",
+  portfolio: "/api/portfolio",
   contact: "/api/contact",
 } as const;
+
+export function portfolioProjectEndpoint(slug: string) {
+  return `/api/portfolio/${slug}`;
+}

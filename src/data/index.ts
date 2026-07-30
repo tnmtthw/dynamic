@@ -9,3 +9,4 @@ export { galleryImages } from "./gallery";
 export { aboutPage } from "./about";
 export { packagesPage } from "./packages";
 export { servicesPage } from "./services-page";
+export { portfolioPage } from "./portfolio";

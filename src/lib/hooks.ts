@@ -2,13 +2,14 @@
 
 import useSWR, { type SWRConfiguration } from "swr";
 import { fetcher, postJson } from "./fetcher";
-import { ENDPOINTS } from "./endpoints";
+import { ENDPOINTS, portfolioProjectEndpoint } from "./endpoints";
 import {
   aboutPage as aboutData,
   features as featuresData,
   featuredStories as storiesData,
   heroSlides as heroData,
   packagesPage as packagesData,
+  portfolioPage as portfolioData,
   services as servicesData,
   servicesPage as servicesPageData,
   siteConfig as siteData,
@@ -21,6 +22,8 @@ import type {
   FeaturedStory,
   HeroSlide,
   PackagesPage,
+  PortfolioPage,
+  PortfolioProject,
   Service,
   ServicesPage,
   SiteConfig,
@@ -109,6 +112,41 @@ export function useServicesPage() {
     ...defaultConfig,
     fallbackData: servicesPageData,
   });
+}
+
+export function usePortfolio() {
+  return useSWR<PortfolioPage>(ENDPOINTS.portfolio, fetcher, {
+    ...defaultConfig,
+    fallbackData: portfolioData,
+  });
+}
+
+export interface PortfolioProjectResponse {
+  project: PortfolioProject;
+  related: PortfolioProject[];
+}
+
+export function usePortfolioProject(slug: string) {
+  const fallbackProject = portfolioData.projects.find((p) => p.slug === slug);
+  const fallbackRelated = portfolioData.projects
+    .filter(
+      (p) =>
+        fallbackProject &&
+        p.slug !== slug &&
+        p.categoryId === fallbackProject.categoryId
+    )
+    .slice(0, 3);
+
+  return useSWR<PortfolioProjectResponse>(
+    slug ? portfolioProjectEndpoint(slug) : null,
+    fetcher,
+    {
+      ...defaultConfig,
+      fallbackData: fallbackProject
+        ? { project: fallbackProject, related: fallbackRelated }
+        : undefined,
+    }
+  );
 }
 
 export interface BookingPayload {

@@ -28,7 +28,7 @@ export function AboutHero() {
             <span className="text-[11px] font-semibold uppercase tracking-[0.25em] text-white/70">
               {hero.label}
             </span>
-            <span className="h-px w-10 bg-white/40" />
+            <span className="h-px w-10 bg-brand" />
           </div>
           <h1 className="font-serif text-4xl font-medium leading-tight text-white sm:text-5xl lg:text-6xl">
             {hero.title}
@@ -40,7 +40,7 @@ export function AboutHero() {
             href={hero.ctaHref}
             className="mt-8 inline-flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.18em] text-white transition-opacity hover:opacity-80"
           >
-            <span className="flex h-11 w-11 items-center justify-center rounded-full border border-white/50">
+            <span className="flex h-11 w-11 items-center justify-center rounded-full border border-brand text-brand">
               <PlayIcon className="ml-0.5 h-4 w-4" />
             </span>
             {hero.ctaLabel}
@@ -92,7 +92,7 @@ export function AboutJourney() {
               <span className="text-[11px] font-semibold uppercase tracking-[0.25em] text-white/50">
                 {journey.label}
               </span>
-              <span className="h-px w-10 bg-white/25" />
+              <span className="h-px w-10 bg-brand" />
             </div>
             <h2 className="max-w-sm font-serif text-3xl font-medium leading-tight text-white sm:text-4xl">
               {journey.title}
@@ -102,7 +102,7 @@ export function AboutJourney() {
             </p>
             <a
               href={journey.ctaHref}
-              className="mt-8 inline-flex items-center gap-2 rounded-full border border-white/40 px-6 py-3 text-[11px] font-semibold uppercase tracking-[0.15em] text-white transition-colors hover:bg-white hover:text-black"
+              className="mt-8 inline-flex items-center gap-2 rounded-full border border-brand px-6 py-3 text-[11px] font-semibold uppercase tracking-[0.15em] text-white transition-colors hover:bg-brand"
             >
               {journey.ctaLabel}
               <ArrowUpRightIcon className="h-3.5 w-3.5" />
@@ -110,12 +110,12 @@ export function AboutJourney() {
           </div>
 
           <div className="relative">
-            <div className="absolute left-0 right-0 top-[1.15rem] hidden h-px bg-white/20 lg:block" />
+            <div className="absolute left-0 right-0 top-[1.15rem] hidden h-px bg-brand/40 lg:block" />
             <ol className="grid gap-8 sm:grid-cols-2 lg:grid-cols-5 lg:gap-4">
               {journey.milestones.map((item) => (
                 <li key={item.id} className="relative">
-                  <span className="relative z-10 mb-4 flex h-6 w-6 items-center justify-center rounded-full border border-white/40 bg-[#0e0e0e]">
-                    <span className="h-2 w-2 rounded-full bg-white" />
+                  <span className="relative z-10 mb-4 flex h-6 w-6 items-center justify-center rounded-full border border-brand bg-[#0e0e0e]">
+                    <span className="h-2 w-2 rounded-full bg-brand" />
                   </span>
                   <p className="text-sm font-bold text-white">{item.year}</p>
                   <p className="mt-1 text-xs font-semibold text-white/85">

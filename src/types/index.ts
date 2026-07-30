@@ -279,3 +279,38 @@ export interface ServicesPage {
   offerings: ServiceOffering[];
   cta: ServicesPageCta;
 }
+
+export interface PortfolioCategory {
+  id: string;
+  label: string;
+}
+
+export interface PortfolioGalleryImage {
+  id: string;
+  src: string;
+  alt: string;
+}
+
+export interface PortfolioProject {
+  id: string;
+  slug: string;
+  categoryId: string;
+  categoryLabel: string;
+  title: string;
+  location: string;
+  coverImage: string;
+  date?: string;
+  excerpt: string;
+  story: string;
+  services: string[];
+  gallery: PortfolioGalleryImage[];
+  size?: "sm" | "lg";
+}
+
+export interface PortfolioPage {
+  title: string;
+  watermark: string;
+  description: string;
+  categories: PortfolioCategory[];
+  projects: PortfolioProject[];
+}

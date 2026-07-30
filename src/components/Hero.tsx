@@ -61,8 +61,8 @@ export function Hero() {
 
           <div className="mt-9 flex flex-col gap-4 sm:flex-row sm:items-center">
             <a
-              href="#portfolio"
-              className="group inline-flex items-center justify-center gap-2 rounded-full bg-white px-8 py-4 text-xs font-semibold uppercase tracking-[0.18em] text-black transition-transform hover:scale-[1.03]"
+              href="/portfolio"
+              className="group inline-flex items-center justify-center gap-2 rounded-full bg-brand px-8 py-4 text-xs font-semibold uppercase tracking-[0.18em] text-white transition-transform hover:scale-[1.03] hover:bg-brand-hover"
             >
               View Portfolio
               <ArrowUpRightIcon className="h-4 w-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
@@ -92,7 +92,7 @@ export function Hero() {
               aria-label={`Go to slide ${i + 1}`}
               onClick={() => setActive(i)}
               className={`h-2 w-2 rounded-full transition-colors ${
-                i === active ? "bg-white" : "bg-white/40"
+                i === active ? "bg-brand" : "bg-white/40"
               }`}
             />
           ))}
@@ -104,7 +104,7 @@ export function Hero() {
         type="button"
         className="absolute bottom-10 right-6 z-10 hidden items-center gap-3 text-white lg:right-10 lg:flex"
       >
-        <span className="flex h-11 w-11 items-center justify-center rounded-full border border-white/60">
+        <span className="flex h-11 w-11 items-center justify-center rounded-full border border-brand text-brand">
           <PlayIcon className="ml-0.5 h-4 w-4" />
         </span>
         <span className="text-xs font-medium tracking-wide">Play Showreel</span>

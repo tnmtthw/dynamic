@@ -39,7 +39,7 @@ export function PackagesHero() {
             <span className="text-[11px] font-semibold uppercase tracking-[0.25em] text-white/70">
               {hero.label}
             </span>
-            <span className="h-px w-10 bg-white/40" />
+            <span className="h-px w-10 bg-brand" />
           </div>
           <h1 className="font-serif text-4xl font-medium leading-tight text-white sm:text-5xl lg:text-6xl">
             {hero.title}
@@ -57,17 +57,23 @@ function PackageCard({ plan }: { plan: PackagePlan }) {
   return (
     <article
       className={`relative flex h-full min-w-[260px] flex-col rounded-2xl bg-white p-6 shadow-sm sm:min-w-[280px] ${
-        plan.popular ? "ring-1 ring-black" : "ring-1 ring-black/5"
+        plan.popular ? "ring-2 ring-brand" : "ring-1 ring-black/5"
       }`}
     >
       {plan.popular && (
-        <span className="absolute -top-3 left-1/2 -translate-x-1/2 rounded-full bg-black px-3 py-1 text-[10px] font-semibold uppercase tracking-[0.15em] text-white">
+        <span className="absolute -top-3 left-1/2 -translate-x-1/2 rounded-full bg-brand px-3 py-1 text-[10px] font-semibold uppercase tracking-[0.15em] text-white">
           Most Popular
         </span>
       )}
 
       <div className="mb-5 flex justify-center">
-        <span className="flex h-12 w-12 items-center justify-center rounded-full bg-black text-white">
+        <span
+          className={
+            plan.popular
+              ? "flex h-12 w-12 items-center justify-center rounded-full bg-brand text-white"
+              : "flex h-12 w-12 items-center justify-center rounded-full bg-black text-white"
+          }
+        >
           <PackageGlyph icon={plan.icon} className="h-5 w-5" />
         </span>
       </div>
@@ -83,7 +89,7 @@ function PackageCard({ plan }: { plan: PackagePlan }) {
             key={feature}
             className="flex items-start gap-2 text-xs leading-snug text-black/65"
           >
-            <CheckIcon className="mt-0.5 h-3.5 w-3.5 shrink-0 text-black" />
+            <CheckIcon className="mt-0.5 h-3.5 w-3.5 shrink-0 text-brand" />
             {feature}
           </li>
         ))}
@@ -102,8 +108,8 @@ function PackageCard({ plan }: { plan: PackagePlan }) {
         href="/#contact"
         className={`mt-5 inline-flex items-center justify-center gap-2 rounded-full px-5 py-3 text-[11px] font-semibold uppercase tracking-[0.15em] transition-colors ${
           plan.popular
-            ? "bg-black text-white hover:bg-black/85"
-            : "border border-black/20 text-[#1a1a1a] hover:bg-black hover:text-white"
+            ? "bg-brand text-white hover:bg-brand-hover"
+            : "border border-black/20 text-[#1a1a1a] hover:bg-brand hover:border-brand hover:text-white"
         }`}
       >
         Inquire Now
@@ -144,7 +150,7 @@ export function PackagesPlans() {
                 onClick={() => setActiveCategory(category.id)}
                 className={`flex-1 rounded-full px-2 py-2.5 text-center text-[10px] font-semibold uppercase tracking-[0.1em] transition-colors sm:px-3 sm:text-[11px] sm:tracking-[0.12em] ${
                   active
-                    ? "bg-black text-white"
+                    ? "bg-brand text-white"
                     : "text-black/55 hover:text-black"
                 }`}
               >
@@ -230,7 +236,7 @@ export function PackagesCta() {
         </div>
         <a
           href={cta.ctaHref}
-          className="inline-flex shrink-0 items-center justify-center gap-2 self-start rounded-full bg-white px-7 py-4 text-[11px] font-semibold uppercase tracking-[0.15em] text-black transition-transform hover:scale-[1.03] sm:self-center"
+          className="inline-flex shrink-0 items-center justify-center gap-2 self-start rounded-full bg-brand px-7 py-4 text-[11px] font-semibold uppercase tracking-[0.15em] text-white transition-transform hover:scale-[1.03] hover:bg-brand-hover sm:self-center"
         >
           {cta.ctaLabel}
           <ArrowUpRightIcon className="h-3.5 w-3.5" />

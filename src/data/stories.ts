@@ -8,7 +8,7 @@ export const featuredStories: FeaturedStory[] = [
     location: "Tagaytay Highlands",
     image:
       "https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1200&q=80",
-    href: "#portfolio",
+    href: "/portfolio/john-angela",
   },
   {
     id: "reena-18th",
@@ -17,7 +17,7 @@ export const featuredStories: FeaturedStory[] = [
     location: "Sunbay Event Place",
     image:
       "https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=1200&q=80",
-    href: "#portfolio",
+    href: "/portfolio/reena-18th",
   },
   {
     id: "timothy-james",
@@ -26,7 +26,7 @@ export const featuredStories: FeaturedStory[] = [
     location: "Jolly Land Manila",
     image:
       "https://images.unsplash.com/photo-1530103862676-de8c9debad1d?auto=format&fit=crop&w=1200&q=80",
-    href: "#portfolio",
+    href: "/portfolio/timothy-james",
   },
   {
     id: "ahd-pldt",
@@ -35,7 +35,7 @@ export const featuredStories: FeaturedStory[] = [
     location: "Dusit Thani Manila",
     image:
       "https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=1200&q=80",
-    href: "#portfolio",
+    href: "/portfolio/ahd-pldt-demo",
   },
   {
     id: "sage-avery",
@@ -44,6 +44,6 @@ export const featuredStories: FeaturedStory[] = [
     location: "Sta. Clara De Montefalco Parish",
     image:
       "https://images.unsplash.com/photo-1519689680058-324335c77eba?auto=format&fit=crop&w=1200&q=80",
-    href: "#portfolio",
+    href: "/portfolio/sage-avery",
   },
 ];

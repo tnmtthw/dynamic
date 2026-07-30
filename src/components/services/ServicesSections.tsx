@@ -15,7 +15,7 @@ import {
   ServicesPageGlyph,
 } from "../icons";
 
-const ACCENT = "#c4a484";
+const ACCENT = "#e30613";
 
 export function ServicesHero() {
   const { data } = useServicesPage();
@@ -35,7 +35,7 @@ export function ServicesHero() {
       <div className="relative z-10 mx-auto w-full max-w-7xl px-6 lg:px-10">
         <div className="max-w-2xl">
           <div className="mb-5 flex items-center gap-3">
-            <span className="h-px w-8 bg-white/40" />
+            <span className="h-px w-8 bg-brand" />
             <span className="text-[11px] font-semibold uppercase tracking-[0.25em] text-white/70">
               {hero.label}
             </span>
@@ -50,7 +50,7 @@ export function ServicesHero() {
             href={hero.ctaHref}
             className="mt-8 inline-flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.18em] text-white transition-opacity hover:opacity-80"
           >
-            <span className="flex h-11 w-11 items-center justify-center rounded-full border border-white/50">
+            <span className="flex h-11 w-11 items-center justify-center rounded-full border border-brand text-brand">
               <PlayIcon className="ml-0.5 h-4 w-4" />
             </span>
             {hero.ctaLabel}
@@ -206,8 +206,7 @@ function ServiceModal({
 
           <a
             href="/#contact"
-            className="mt-8 flex w-full items-center justify-center gap-2 rounded-full px-6 py-4 text-[11px] font-semibold uppercase tracking-[0.15em] text-[#1a1a1a] transition-opacity hover:opacity-90"
-            style={{ backgroundColor: ACCENT }}
+            className="mt-8 flex w-full items-center justify-center gap-2 rounded-full bg-brand px-6 py-4 text-[11px] font-semibold uppercase tracking-[0.15em] text-white transition-opacity hover:bg-brand-hover"
           >
             Inquire About {service.title}
             <ArrowUpRightIcon className="h-3.5 w-3.5" />
@@ -287,7 +286,7 @@ function ServiceModal({
                 <span
                   key={img.id}
                   className={`h-1 rounded-full transition-all ${
-                    i === activeImage ? "w-5 bg-white" : "w-2 bg-white/35"
+                    i === activeImage ? "w-5 bg-brand" : "w-2 bg-white/35"
                   }`}
                 />
               ))}
@@ -345,7 +344,7 @@ export function ServicesGrid() {
                 <button
                   type="button"
                   onClick={() => setActiveId(service.id)}
-                  className="mt-4 inline-flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-[0.15em] text-white transition-opacity hover:opacity-80"
+                  className="mt-4 inline-flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-[0.15em] text-brand transition-opacity hover:opacity-80"
                 >
                   Learn More
                   <ArrowUpRightIcon className="h-3.5 w-3.5" />
@@ -388,7 +387,7 @@ export function ServicesCta() {
         </div>
         <a
           href={cta.ctaHref}
-          className="inline-flex shrink-0 items-center justify-center gap-2 self-start rounded-full bg-white px-7 py-4 text-[11px] font-semibold uppercase tracking-[0.15em] text-black transition-transform hover:scale-[1.03] sm:self-center"
+          className="inline-flex shrink-0 items-center justify-center gap-2 self-start rounded-full bg-brand px-7 py-4 text-[11px] font-semibold uppercase tracking-[0.15em] text-white transition-transform hover:scale-[1.03] hover:bg-brand-hover sm:self-center"
         >
           {cta.ctaLabel}
           <ArrowUpRightIcon className="h-3.5 w-3.5" />
